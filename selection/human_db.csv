@@ -1,0 +1,12 @@
+﻿source,db_id,input_order,stage,reason,selection_order,tables,raw,kept,single,multi
+ScienceBenchmark,cordis_temporary,1,human,,1,19,100,99,39,60
+ScienceBenchmark,skyserver_dr16_2020_11_30,2,human,,2,6,100,97,6,91
+ScienceBenchmark,oncomx_v1_0_25_small,3,human,,3,25,99,99,40,59
+KaggleDBQA,WorldSoccerDataBase,4,excluded,source_review,,2,18,0,0,0
+KaggleDBQA,Pesticide,5,human,,4,2,50,50,42,8
+KaggleDBQA,USWildFires,6,human,,5,1,37,37,37,0
+KaggleDBQA,GeoNuclearData,7,human,,6,1,32,32,32,0
+KaggleDBQA,WhatCDHipHop,8,excluded,source_review,,2,41,0,0,0
+KaggleDBQA,TheHistoryofBaseball,9,excluded,source_review,,5,39,0,0,0
+KaggleDBQA,StudentMathScore,10,human,,7,3,28,28,15,13
+KaggleDBQA,GreaterManchesterCrime,11,human,,8,1,27,27,27,0

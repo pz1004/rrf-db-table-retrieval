@@ -1,0 +1,7 @@
+﻿Encoder,Catalog,Tuned RRF,RRF+DB,Delta All,95% CI for Delta All,Delta Multi,Delta Single
+BGE-small,Separate,67.29,76.93,+9.65,"[7.47, 11.88]",+18.02,−4.13
+BGE-small,Pooled,59.74,70.74,+11.00,"[8.74, 13.44]",+20.56,−3.95
+E5-small,Separate,68.08,77.51,+9.42,"[7.41, 11.58]",+17.90,−3.76
+E5-small,Pooled,61.38,71.81,+10.42,"[8.24, 12.80]",+19.62,−3.33
+BGE-large,Separate,69.65,78.18,+8.53,"[6.63, 10.50]",+17.24,−4.72
+BGE-large,Pooled,62.73,72.40,+9.67,"[7.50, 11.98]",+19.45,−5.46
